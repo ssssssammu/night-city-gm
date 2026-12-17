@@ -61,7 +61,7 @@ These steps are for Windows PowerShell. On macOS/Linux, use `python3` instead of
    python app.py
    ```
 6. Open **http://127.0.0.1:7860** in your browser. For multiplayer, open the same address in one browser tab per player (up to 4).
-7. In each tab, enter a handle, pick a Role and pronouns, and press **Join the crew**. Then any player presses **Start a new gig**..
+7. In each tab, enter a handle, pick a Role and pronouns, and press **Join the crew**. Then any player presses **Start a new gig**.
 
 ## 5. Usage Examples
 
